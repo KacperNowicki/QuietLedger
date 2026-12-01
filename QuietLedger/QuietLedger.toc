@@ -1,0 +1,24 @@
+## Interface: 120105, 120107
+## Title: Quiet Ledger
+## Notes: Shows where your gold comes from and where it goes, across all your characters.
+## Author: Quiet Ledger contributors
+## Version: 2.1.0
+## X-Curse-Project-ID: 1845325
+## SavedVariables: QuietLedgerDB, QuietLedgerDebug
+## IconTexture: Interface\AddOns\QuietLedger\Media\Textures\logo
+## AddonCompartmentFunc: QuietLedger_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: QuietLedger_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: QuietLedger_OnAddonCompartmentLeave
+## DefaultState: enabled
+
+Core.lua
+Tracker.lua
+UI\Theme.lua
+UI\Widgets.lua
+UI\Table.lua
+UI\Views.lua
+UI\Chart.lua
+UI\Window.lua
+UI\Minimap.lua
+UI\Options.lua
+UI\Setup.lua

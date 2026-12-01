@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Quiet Ledger logo</title>
+  <desc id="description">A ledger page on a dark tile with a violet bookmark. Three lines: a gold coin, a green mark pointing up and a red mark pointing down.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F2030"/>
+      <stop offset="1" stop-color="#0F1016"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#8A84F2" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#8A84F2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3E4160"/>
+      <stop offset="1" stop-color="#30324A"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E9AE45"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="224" fill="url(#tile)"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#glow)"/>
+  <rect x="10" y="10" width="1004" height="1004" rx="214" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="20"/>
+
+  <g id="ledger">
+    <rect x="160" y="150" width="704" height="724" rx="72" fill="url(#page)"/>
+    <path d="M716 150h88v164l-44-36-44 36Z" fill="#8A84F2"/>
+    <circle cx="290" cy="342" r="62" fill="url(#coin)"/>
+    <circle cx="290" cy="342" r="36" fill="none" stroke="#9A6A1E" stroke-opacity="0.45" stroke-width="12"/>
+    <rect x="392" y="304" width="290" height="76" rx="38" fill="#F0F0F7"/>
+    <path d="M290 450 346 544H234Z" fill="#5FD38A" stroke="#5FD38A" stroke-width="28" stroke-linejoin="round"/>
+    <rect x="392" y="474" width="372" height="76" rx="38" fill="#F0F0F7" fill-opacity="0.82"/>
+    <path d="M290 745 346 651H234Z" fill="#EF6B6B" stroke="#EF6B6B" stroke-width="28" stroke-linejoin="round"/>
+    <rect x="392" y="644" width="320" height="76" rx="38" fill="#F0F0F7" fill-opacity="0.66"/>
+  </g>
+</svg>
